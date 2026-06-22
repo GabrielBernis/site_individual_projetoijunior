@@ -1,6 +1,6 @@
 body {
     background-color: rgb(65, 65, 65);
-    font-family: sans-serif;
+    font-family: 'Inter', sans-serif;
     color:antiquewhite;
     max-width: 1000px;
   margin: 0 auto;
@@ -58,4 +58,28 @@ section#sobre h2{
 }
 section {
   margin-bottom: 60px;
+}
+h2 {
+  border-bottom: 2px solid antiquewhite;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+nav a {
+  color: antiquewhite;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+nav a:hover {
+  opacity: 0.6;
+}
+.sobre-flex {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.sobre-flex img {
+  width: 250px;
+  object-fit: cover;
+  border-radius: 16px;
 }
