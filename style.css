@@ -1,0 +1,61 @@
+body {
+    background-color: rgb(65, 65, 65);
+    font-family: sans-serif;
+    color:antiquewhite;
+    max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+nav ul {
+  display: flex;
+  gap: 20px; 
+}
+nav ul li {
+  list-style: none;
+}
+.grid-dos-projetos{
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+article {
+  padding: 20px;
+  background-color: rgb(39, 39, 39);
+  border-radius: 8px;
+}
+
+section#contato ul li {
+  list-style: none; 
+}
+footer {
+  margin-top: auto;
+}
+section#contato h2{
+ background-color: black; 
+ padding: 5px;
+ border-radius: 8px;
+ max-width: 92px;
+ font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+section#projetos h2{
+ background-color: black; 
+ padding: 5px;
+ border-radius: 8px;
+ max-width: 100px;
+ font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+section#sobre h2{
+ background-color: black; 
+ padding: 5px;
+ border-radius: 8px;
+ max-width: 125px;
+ font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+section {
+  margin-bottom: 60px;
+}
